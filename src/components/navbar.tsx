@@ -12,7 +12,16 @@ import { DATA } from "@/data/resume";
 export default function Navbar() {
   return (
     <div className="pointer-events-none fixed inset-x-0 bottom-4 z-30">
-      <Dock className="z-50 pointer-events-auto relative h-14 p-2 w-fit mx-auto flex items-center gap-1.5 sm:gap-2 origin-bottom scale-[0.92] min-[420px]:scale-100 border border-white/60 dark:border-white/25 bg-white/25 dark:bg-white/10 bg-gradient-to-br from-white/60 via-white/15 to-transparent dark:from-white/25 dark:via-white/10 dark:to-transparent backdrop-blur-2xl backdrop-saturate-[180%] backdrop-brightness-110 shadow-[inset_0_1px_1px_rgba(255,255,255,0.9),inset_0_-1px_1px_rgba(255,255,255,0.35),inset_1px_0_1px_rgba(255,255,255,0.45),inset_-1px_0_1px_rgba(255,255,255,0.45),0_10px_36px_rgba(0,0,0,0.16)]">
+      <svg aria-hidden="true" className="absolute h-0 w-0">
+        <defs>
+          <filter id="liquid-glass" x="-20%" y="-20%" width="140%" height="140%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.008 0.012" numOctaves="2" seed="7" result="noise" />
+            <feGaussianBlur in="noise" stdDeviation="2" result="blurred" />
+            <feDisplacementMap in="SourceGraphic" in2="blurred" scale="36" xChannelSelector="R" yChannelSelector="G" />
+          </filter>
+        </defs>
+      </svg>
+      <Dock className="z-50 pointer-events-auto relative h-14 p-2 w-fit mx-auto flex items-center gap-1.5 sm:gap-2 origin-bottom scale-[0.92] min-[420px]:scale-100 border border-white/60 dark:border-white/25 bg-white/25 dark:bg-white/10 bg-gradient-to-br from-white/60 via-white/15 to-transparent dark:from-white/25 dark:via-white/10 dark:to-transparent liquid-glass shadow-[inset_0_1px_1px_rgba(255,255,255,0.9),inset_0_-1px_1px_rgba(255,255,255,0.35),inset_1px_0_1px_rgba(255,255,255,0.45),inset_-1px_0_1px_rgba(255,255,255,0.45),0_10px_36px_rgba(0,0,0,0.16)]">
         {DATA.navbar.map((item) => {
           const isExternal = item.href.startsWith("http");
           return (
