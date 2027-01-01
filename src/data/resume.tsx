@@ -206,7 +206,7 @@ export const DATA = {
           icon: <Icons.gitlab className="size-3" />,
         },
       ],
-      image: "",
+      image: "/gigafan.svg",
       video: "",
     },
 
