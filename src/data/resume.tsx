@@ -109,7 +109,7 @@ export const DATA = {
       badges: [],
       location: "Presential",
       title: "Hardware Technician",
-      logoUrl: "../Fervimax.png",
+      logoUrl: "/fervimax.png",
       start: "Currently working",
       end: "",
       description:
