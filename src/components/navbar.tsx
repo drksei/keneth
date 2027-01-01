@@ -23,7 +23,7 @@ export default function Navbar() {
                   target={isExternal ? "_blank" : undefined}
                   rel={isExternal ? "noopener noreferrer" : undefined}
                 >
-                  <DockIcon className="rounded-full cursor-pointer bg-white/60 dark:bg-white/15 p-0 text-foreground/80 hover:text-foreground hover:bg-white/80 dark:hover:bg-white/25 backdrop-blur-md border border-white/60 dark:border-white/25 shadow-[inset_0_1px_0_rgba(255,255,255,0.7)] transition-colors">
+                  <DockIcon className="rounded-3xl cursor-pointer bg-white/60 dark:bg-white/15 p-0 text-foreground/80 hover:text-foreground hover:bg-white/80 dark:hover:bg-white/25 backdrop-blur-md border border-white/60 dark:border-white/25 shadow-[inset_0_1px_0_rgba(255,255,255,0.7)] transition-colors">
                     <item.icon className="size-full rounded-sm overflow-hidden object-contain" />
                   </DockIcon>
                 </a>
@@ -56,7 +56,7 @@ export default function Navbar() {
                     target={isExternal ? "_blank" : undefined}
                     rel={isExternal ? "noopener noreferrer" : undefined}
                   >
-                    <DockIcon className="rounded-full cursor-pointer bg-white/60 dark:bg-white/15 p-0 text-foreground/80 hover:text-foreground hover:bg-white/80 dark:hover:bg-white/25 backdrop-blur-md border border-white/60 dark:border-white/25 shadow-[inset_0_1px_0_rgba(255,255,255,0.7)] transition-colors">
+                    <DockIcon className="rounded-3xl cursor-pointer bg-white/60 dark:bg-white/15 p-0 text-foreground/80 hover:text-foreground hover:bg-white/80 dark:hover:bg-white/25 backdrop-blur-md border border-white/60 dark:border-white/25 shadow-[inset_0_1px_0_rgba(255,255,255,0.7)] transition-colors">
                       <IconComponent className="size-full rounded-sm overflow-hidden object-contain" />
                     </DockIcon>
                   </a>
@@ -78,7 +78,7 @@ export default function Navbar() {
         />
         <Tooltip>
           <TooltipTrigger asChild>
-            <DockIcon className="rounded-full cursor-pointer bg-white/60 dark:bg-white/15 p-0 text-foreground/80 hover:text-foreground hover:bg-white/80 dark:hover:bg-white/25 backdrop-blur-md border border-white/60 dark:border-white/25 shadow-[inset_0_1px_0_rgba(255,255,255,0.7)] transition-colors">
+            <DockIcon className="rounded-3xl cursor-pointer bg-white/60 dark:bg-white/15 p-0 text-foreground/80 hover:text-foreground hover:bg-white/80 dark:hover:bg-white/25 backdrop-blur-md border border-white/60 dark:border-white/25 shadow-[inset_0_1px_0_rgba(255,255,255,0.7)] transition-colors">
               <ModeToggle className="size-full cursor-pointer" />
             </DockIcon>
           </TooltipTrigger>
