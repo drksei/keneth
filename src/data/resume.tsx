@@ -186,6 +186,31 @@ export const DATA = {
   ],
   projects: [
     {
+      title: "GigaFAN",
+      href: "https://gitlab.com/keneth.rapalo/gigafan",
+      dates: "AORUS 15G fan control for Linux",
+      active: true,
+      description:
+        "Graphical fan and Embedded Controller (EC) control app for the Gigabyte AORUS 15G KB on Linux. Live fan speed and CPU/GPU temperature monitoring, preset modes and an editable persistent custom fan curve, packaged with PyInstaller so it runs without installing Python.",
+      technologies: [
+        "Python",
+        "PySide6",
+        "Linux",
+        "PolicyKit",
+        "PyInstaller",
+      ],
+      links: [
+        {
+          type: "Repository",
+          href: "https://gitlab.com/keneth.rapalo/gigafan",
+          icon: <Icons.gitlab className="size-3" />,
+        },
+      ],
+      image: "",
+      video: "",
+    },
+
+    {
       title: "Five nights in darkness",
       href: "https://gitlab.com/keneth.rapalo/plinga_studios",
       dates: "A 2D Godot game",
