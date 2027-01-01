@@ -40,10 +40,10 @@ export default function Navbar() {
               <TooltipContent
                 side="top"
                 sideOffset={8}
-                className="liquid-glass rounded-xl border border-white/60 dark:border-white/15 bg-white/35 dark:bg-neutral-950/55 bg-gradient-to-br from-white/60 via-white/15 to-transparent dark:from-white/15 dark:via-black/25 dark:to-black/45 text-foreground px-4 py-2 text-sm font-medium shadow-[inset_0_1px_1px_rgba(255,255,255,0.9),inset_0_-1px_1px_rgba(255,255,255,0.35),0_10px_36px_rgba(0,0,0,0.16)]"
+                className="rounded-xl bg-primary text-primary-foreground px-4 py-2 text-sm shadow-[0_10px_40px_-10px_rgba(0,0,0,0.3)] dark:shadow-[0_10px_40px_-10px_rgba(0,0,0,0.5)]"
               >
                 <p>{item.label}</p>
-                <TooltipArrow className="fill-white/50 dark:fill-neutral-900/70" />
+                <TooltipArrow className="fill-primary" />
               </TooltipContent>
             </Tooltip>
           );
@@ -73,10 +73,10 @@ export default function Navbar() {
                 <TooltipContent
                   side="top"
                   sideOffset={8}
-                  className="liquid-glass rounded-xl border border-white/60 dark:border-white/15 bg-white/35 dark:bg-neutral-950/55 bg-gradient-to-br from-white/60 via-white/15 to-transparent dark:from-white/15 dark:via-black/25 dark:to-black/45 text-foreground px-4 py-2 text-sm font-medium shadow-[inset_0_1px_1px_rgba(255,255,255,0.9),inset_0_-1px_1px_rgba(255,255,255,0.35),0_10px_36px_rgba(0,0,0,0.16)]"
+                  className="rounded-xl bg-primary text-primary-foreground px-4 py-2 text-sm shadow-[0_10px_40px_-10px_rgba(0,0,0,0.3)] dark:shadow-[0_10px_40px_-10px_rgba(0,0,0,0.5)]"
                 >
                   <p>{name}</p>
-                  <TooltipArrow className="fill-white/50 dark:fill-neutral-900/70" />
+                  <TooltipArrow className="fill-primary" />
                 </TooltipContent>
               </Tooltip>
             );
@@ -94,10 +94,10 @@ export default function Navbar() {
           <TooltipContent
             side="top"
             sideOffset={8}
-            className="liquid-glass rounded-xl border border-white/60 dark:border-white/15 bg-white/35 dark:bg-neutral-950/55 bg-gradient-to-br from-white/60 via-white/15 to-transparent dark:from-white/15 dark:via-black/25 dark:to-black/45 text-foreground px-4 py-2 text-sm font-medium shadow-[inset_0_1px_1px_rgba(255,255,255,0.9),inset_0_-1px_1px_rgba(255,255,255,0.35),0_10px_36px_rgba(0,0,0,0.16)]"
+            className="rounded-xl bg-primary text-primary-foreground px-4 py-2 text-sm shadow-[0_10px_40px_-10px_rgba(0,0,0,0.3)] dark:shadow-[0_10px_40px_-10px_rgba(0,0,0,0.5)]"
           >
             <p>Theme</p>
-            <TooltipArrow className="fill-white/50 dark:fill-neutral-900/70" />
+            <TooltipArrow className="fill-primary" />
           </TooltipContent>
         </Tooltip>
       </Dock>
