@@ -11,8 +11,8 @@ import { DATA } from "@/data/resume";
 
 export default function Navbar() {
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-4 z-30 px-4">
-      <Dock className="z-50 pointer-events-auto relative h-14 p-2 w-fit max-w-full mx-auto flex items-center gap-1.5 sm:gap-2 border border-white/50 dark:border-white/20 bg-white/50 dark:bg-neutral-900/40 bg-gradient-to-b from-white/50 via-white/20 to-white/5 dark:from-white/20 dark:via-white/10 dark:to-white/5 backdrop-blur-xl backdrop-saturate-150 shadow-[inset_0_1px_0_rgba(255,255,255,0.7),inset_0_-1px_0_rgba(255,255,255,0.25),0_8px_32px_rgba(0,0,0,0.12)]">
+    <div className="pointer-events-none fixed inset-x-0 bottom-4 z-30">
+      <Dock className="z-50 pointer-events-auto relative h-14 p-2 w-fit mx-auto flex items-center gap-1.5 sm:gap-2 origin-bottom scale-[0.92] min-[420px]:scale-100 border border-white/50 dark:border-white/20 bg-white/50 dark:bg-neutral-900/40 bg-gradient-to-b from-white/50 via-white/20 to-white/5 dark:from-white/20 dark:via-white/10 dark:to-white/5 backdrop-blur-xl backdrop-saturate-150 shadow-[inset_0_1px_0_rgba(255,255,255,0.7),inset_0_-1px_0_rgba(255,255,255,0.25),0_8px_32px_rgba(0,0,0,0.12)]">
         {DATA.navbar.map((item) => {
           const isExternal = item.href.startsWith("http");
           return (
