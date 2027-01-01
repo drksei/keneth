@@ -27,7 +27,7 @@ export const DATA = {
     "$Hardware, Systems & Network Support Specialist.",
   summary:
     "Versatile IT Systems Technician skilled in hardware assembly, OS deployment, and system maintenance. Committed to building high-performance hardware solutions and maintaining robust computing environments. Outside of my profession, I really enjoy about 2D character design check it out at my [VSCO ↗](https://vsco.co/drkv2/gallery/)",
-  avatarUrl: "/me.jpg",
+  avatarUrl: "/profile.svg",
   skills: [
     { name: "React", icon: ReactLight },
     { name: "Next.js", icon: NextjsIconDark },
